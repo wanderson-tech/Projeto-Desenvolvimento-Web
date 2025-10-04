@@ -1,0 +1,5 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Essencial para garantir que padding e border não aumentem o tamanho final */
+}
